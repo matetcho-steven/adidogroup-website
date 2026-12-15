@@ -8,9 +8,10 @@ A responsive, static corporate website introducing AdidoGroup, its vision, worki
 
 ## Files
 
-- `index.html` — page structure, metadata and Organization structured data
+- `index.html` — page structure, SEO metadata and structured data
 - `styles.css` — responsive visual system
-- `script.js` — mobile navigation and current-year footer
+- `script.js` — mobile menu, header state, scroll reveal, current-year footer
+- `og-image.png` — link preview image (1200×630) for social sharing
 - `robots.txt` and `sitemap.xml` — search crawler guidance
 - `favicon.svg` — browser icon
 

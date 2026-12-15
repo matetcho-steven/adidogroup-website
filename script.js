@@ -13,15 +13,20 @@
   if (toggle && nav) {
     toggle.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
     nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => setMenu(false)));
+    /* Tap or click anywhere outside the menu closes it */
+    document.addEventListener('click', (e) => {
+      if (nav.classList.contains('open') && !nav.contains(e.target) && !toggle.contains(e.target)) setMenu(false);
+    });
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && nav.classList.contains('open')) {
         setMenu(false);
         toggle.focus();
       }
     });
+    window.addEventListener('resize', () => { if (window.innerWidth > 800) setMenu(false); });
   }
 
-  /* Header gets a solid look once the page is scrolled */
+  /* Header gets a line under it once the page is scrolled */
   if (header) {
     let ticking = false;
     const update = () => {
@@ -35,38 +40,6 @@
       }
     }, { passive: true });
     update();
-  }
-
-  /* Reveal sections as they enter the screen */
-  const revealEls = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
-    revealEls.forEach((el) => io.observe(el));
-  } else {
-    revealEls.forEach((el) => el.classList.add('in'));
-  }
-
-  /* Mark the current section in the navigation */
-  const links = nav ? Array.from(nav.querySelectorAll('a[href^="#"]:not(.nav-cta)')) : [];
-  const sections = links.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
-  if ('IntersectionObserver' in window && sections.length) {
-    const spy = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        links.forEach((a) => {
-          if (a.getAttribute('href') === '#' + entry.target.id) a.setAttribute('aria-current', 'true');
-          else a.removeAttribute('aria-current');
-        });
-      });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    sections.forEach((s) => spy.observe(s));
   }
 
   /* Footer year */

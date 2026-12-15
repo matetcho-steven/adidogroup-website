@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="AdidoGroup">
   <meta property="og:locale" content="en">
   <meta property="og:title" content="AdidoGroup — Building what moves us forward">
-  <meta property="og:description" content="An African-rooted venture group using technology, engineering and entrepreneurship to solve real-world problems.">
+  <meta property="og:description" content="AdidoGroup is a technology-driven venture group exploring practical solutions across software, hospitality, real estate and digital innovation.">
   <meta property="og:url" content="https://adidogroup.com/">
   <meta property="og:image" content="https://adidogroup.com/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
   <meta property="og:image:alt" content="AdidoGroup — Building what moves us forward">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AdidoGroup — Building what moves us forward">
-  <meta name="twitter:description" content="An African-rooted venture group using technology, engineering and entrepreneurship to solve real-world problems.">
+  <meta name="twitter:description" content="AdidoGroup is a technology-driven venture group exploring practical solutions across software, hospitality, real estate and digital innovation.">
   <meta name="twitter:image" content="https://adidogroup.com/og-image.png">
 
   <link rel="canonical" href="https://adidogroup.com/">
@@ -29,8 +29,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="/styles.css">
-  <script>document.documentElement.classList.add('js');</script>
-
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -42,11 +40,26 @@
         "url": "https://adidogroup.com/",
         "logo": "https://adidogroup.com/favicon.svg",
         "description": "A technology-driven venture group exploring practical solutions across software, hospitality, real estate and digital innovation.",
-        "brand": { "@type": "Brand", "name": "AdidoGroup" },
+        "founder": {
+          "@type": "Person",
+          "name": "Steven Yao Matetcho",
+          "jobTitle": "Founder & CEO"
+        },
         "subOrganization": [
-          { "@type": "Organization", "name": "Adido Tech", "url": "https://tech.adidogroup.com/" },
-          { "@type": "Organization", "name": "Adido Serve" },
-          { "@type": "Organization", "name": "Adido Homes", "url": "https://homes.adidogroup.com/" }
+          {
+            "@type": "Organization",
+            "name": "Adido Tech",
+            "url": "https://tech.adidogroup.com/"
+          },
+          {
+            "@type": "Organization",
+            "name": "Adido Serve"
+          },
+          {
+            "@type": "Organization",
+            "name": "Adido Homes",
+            "url": "https://homes.adidogroup.com/"
+          }
         ]
       },
       {
@@ -54,7 +67,9 @@
         "@id": "https://adidogroup.com/#website",
         "url": "https://adidogroup.com/",
         "name": "AdidoGroup",
-        "publisher": { "@id": "https://adidogroup.com/#organization" },
+        "publisher": {
+          "@id": "https://adidogroup.com/#organization"
+        },
         "inLanguage": "en"
       }
     ]
@@ -66,36 +81,35 @@
 
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="AdidoGroup home">
-        <span class="brand-mark">A<span>.</span></span>
+      <a class="brand" href="/" aria-label="AdidoGroup home">
+        <span class="brand-mark">A</span>
         <span class="brand-name">adido<span>group</span></span>
       </a>
       <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
       <nav id="site-nav" class="site-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#ventures">Our ventures</a>
-        <a href="#thinking">Our thinking</a>
-        <a href="#contact" class="nav-cta">Get in touch <span aria-hidden="true">↗</span></a>
+        <a href="/about">About</a>
+        <a href="/ventures">Our ventures</a>
+        <a href="/vision">Our vision</a>
+        <a href="/#contact" class="nav-cta">Get in touch</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <!-- Hero -->
     <section class="hero" id="top">
       <div class="hero-shapes" aria-hidden="true"><i class="shape shape-blue"></i><i class="shape shape-amber"></i><i class="shape shape-green"></i></div>
       <div class="container hero-content">
-        <p class="pill"><span class="pill-dot"></span> African roots. Open horizons.</p>
+        <p class="pill">African roots. Open horizons.</p>
         <h1>Building what moves us <mark>forward.</mark></h1>
         <p class="hero-copy">We bring technology, engineering and entrepreneurship together to explore practical solutions to real-world problems — starting from Africa, with a global outlook.</p>
         <div class="hero-actions">
-          <a class="button button-dark" href="#ventures">Explore our ventures <span aria-hidden="true">↓</span></a>
-          <a class="text-link" href="#about">Discover AdidoGroup <span aria-hidden="true">→</span></a>
+          <a class="button button-dark" href="/ventures">Explore our ventures</a>
+          <a class="text-link" href="/about">Discover AdidoGroup</a>
         </div>
         <ul class="hero-ventures" aria-label="Our ventures">
-          <li><a href="#adido-tech" class="chip chip-tech"><i></i>Adido Tech</a></li>
-          <li><a href="#adido-serve" class="chip chip-serve"><i></i>Adido Serve</a></li>
-          <li><a href="#adido-homes" class="chip chip-homes"><i></i>Adido Homes</a></li>
+          <li><a href="/ventures#adido-tech" class="chip chip-tech">Adido Tech</a></li>
+          <li><a href="/ventures#adido-serve" class="chip chip-serve">Adido Serve</a></li>
+          <li><a href="/ventures#adido-homes" class="chip chip-homes">Adido Homes</a></li>
         </ul>
       </div>
     </section>
@@ -110,148 +124,80 @@
       </div>
     </section>
 
-    <!-- About -->
     <section class="intro section-pad" id="about">
       <div class="container">
-        <p class="label reveal">01 — Who we are</p>
-        <h2 class="reveal">Big ideas matter. <em>Useful ideas</em> matter more.</h2>
+        <p class="label">Who we are</p>
+        <h2>Big ideas matter. <em>Useful ideas</em> matter more.</h2>
         <div class="intro-grid">
-          <p class="lead reveal">AdidoGroup is a venture-building platform focused on using technology and enterprise to make everyday systems work better.</p>
-          <div class="intro-text reveal" style="--d:.1s">
+          <p class="lead">AdidoGroup is a venture-building platform focused on using technology and enterprise to make everyday systems work better.</p>
+          <div class="intro-text">
             <p>We are interested in the spaces where human needs meet practical innovation: how businesses operate, how people find opportunities, how services reach customers, and how ideas become things people can actually use.</p>
-            <p>Our approach is curious, hands-on and grounded in the realities of the communities we serve.</p>
+            <a class="button button-dark" href="/about">About AdidoGroup</a>
           </div>
         </div>
-
-        <ol class="focus-list" aria-label="Where human needs meet practical innovation">
-          <li class="reveal"><span>01</span>How businesses operate</li>
-          <li class="reveal" style="--d:.07s"><span>02</span>How people find opportunities</li>
-          <li class="reveal" style="--d:.14s"><span>03</span>How services reach customers</li>
-          <li class="reveal" style="--d:.21s"><span>04</span>How ideas become things people can actually use</li>
-        </ol>
       </div>
     </section>
 
-    <!-- Ventures -->
     <section class="ventures section-pad" id="ventures">
       <div class="container">
         <div class="section-heading">
-          <div class="reveal">
-            <p class="label">02 — What we're building</p>
+          <div>
+            <p class="label">What we're building</p>
             <h2>Different challenges. <em>One forward mindset.</em></h2>
           </div>
-          <p class="section-aside reveal" style="--d:.1s">Our ventures explore opportunities across technology and services. Each has its own focus, while sharing a commitment to thoughtful design and practical value.</p>
+          <p class="section-aside">Our ventures explore opportunities across technology and services. Each has its own focus, while sharing a commitment to thoughtful design and practical value.</p>
         </div>
-
-        <div class="venture-list">
-          <article class="venture venture-tech reveal" id="adido-tech">
-            <div class="venture-copy">
-              <p class="venture-tag"><span>01</span> Software &amp; digital innovation</p>
-              <h3>Adido Tech</h3>
-              <p class="venture-desc">Technology, software engineering and digital solutions shaped around real business and human needs.</p>
-              <a class="pill-link" href="https://tech.adidogroup.com/" target="_blank" rel="noopener">Explore Adido Tech <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span></a>
-            </div>
-            <div class="venture-art" aria-hidden="true">
-              <svg viewBox="0 0 400 300" focusable="false">
-                <g class="art-stroke">
-                  <rect x="140" y="90" width="120" height="120" rx="18"/>
-                  <path d="M165 70v20M200 70v20M235 70v20M165 210v20M200 210v20M235 210v20M120 115h20M120 150h20M120 185h20M260 115h20M260 150h20M260 185h20"/>
-                  <path class="art-faint" d="M165 70V40h-60M235 70V40h70M120 185H80v50M280 115h40V70"/>
-                </g>
-                <g class="art-fill"><circle cx="105" cy="40" r="6"/><circle cx="305" cy="40" r="6"/><circle cx="80" cy="235" r="6"/><circle cx="320" cy="70" r="6"/></g>
-                <text x="200" y="164" text-anchor="middle" class="art-glyph">&lt;/&gt;</text>
-              </svg>
-              <span class="art-label">Ideas into systems</span>
-            </div>
+        <div class="mini-grid">
+          <article class="mini mini-tech">
+            <p class="venture-tag"><span>01</span> Software &amp; digital innovation</p>
+            <h3>Adido Tech</h3>
+            <p class="venture-desc">Technology, software engineering and digital solutions shaped around real business and human needs.</p>
+            <a class="pill-link" href="/ventures#adido-tech">Learn more<span class="sr-only"> about Adido Tech</span></a>
           </article>
-
-          <article class="venture venture-serve reveal" id="adido-serve">
-            <div class="venture-copy">
-              <p class="venture-tag"><span>02</span> Hospitality technology</p>
-              <h3>Adido Serve</h3>
-              <p class="venture-desc">A restaurant technology platform exploring better ways to manage operations and build direct customer relationships.</p>
-              <a class="pill-link" href="https://tech.adidogroup.com/" target="_blank" rel="noopener">Discover our technology work <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span></a>
-            </div>
-            <div class="venture-art" aria-hidden="true">
-              <svg viewBox="0 0 400 300" focusable="false">
-                <g class="art-stroke">
-                  <circle cx="200" cy="125" r="66"/>
-                  <circle class="art-faint" cx="200" cy="125" r="46"/>
-                  <path d="M104 70v40a10 10 0 0 0 20 0V70M114 70v125M296 70c-16 14-20 38-14 62h14M296 70v125"/>
-                  <path d="M150 262h100" class="art-faint"/>
-                </g>
-                <g class="art-fill">
-                  <rect x="150" y="246" width="10" height="16" rx="2"/>
-                  <rect x="170" y="234" width="10" height="28" rx="2"/>
-                  <rect x="190" y="240" width="10" height="22" rx="2"/>
-                  <rect x="210" y="222" width="10" height="40" rx="2"/>
-                  <rect x="230" y="210" width="10" height="52" rx="2"/>
-                </g>
-              </svg>
-              <span class="art-label">Better everyday operations</span>
-            </div>
+          <article class="mini mini-serve">
+            <p class="venture-tag"><span>02</span> Hospitality technology</p>
+            <h3>Adido Serve</h3>
+            <p class="venture-desc">A restaurant technology platform exploring better ways to manage operations and build direct customer relationships.</p>
+            <a class="pill-link" href="/ventures#adido-serve">Learn more<span class="sr-only"> about Adido Serve</span></a>
           </article>
-
-          <article class="venture venture-homes reveal" id="adido-homes">
-            <div class="venture-copy">
-              <p class="venture-tag"><span>03</span> Real estate &amp; property</p>
-              <h3>Adido Homes</h3>
-              <p class="venture-desc">A property-focused venture working to make property discovery and real estate experiences more accessible.</p>
-              <a class="pill-link" href="https://homes.adidogroup.com/" target="_blank" rel="noopener">Visit Adido Homes <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span></a>
-            </div>
-            <div class="venture-art" aria-hidden="true">
-              <svg viewBox="0 0 400 300" focusable="false">
-                <g class="art-stroke">
-                  <path d="M105 150 200 68l95 82M130 135v95h140v-95M236 98V72h24v44"/>
-                  <rect x="184" y="178" width="32" height="52"/>
-                  <rect x="146" y="158" width="24" height="24"/>
-                  <rect x="230" y="158" width="24" height="24"/>
-                  <path class="art-faint" d="M80 230h240"/>
-                  <path d="M334 40c-11 0-20 9-20 20 0 15 20 34 20 34s20-19 20-34c0-11-9-20-20-20Z"/>
-                </g>
-                <circle class="art-fill" cx="334" cy="60" r="6"/>
-              </svg>
-              <span class="art-label">Spaces &amp; possibilities</span>
-            </div>
+          <article class="mini mini-homes">
+            <p class="venture-tag"><span>03</span> Real estate &amp; property</p>
+            <h3>Adido Homes</h3>
+            <p class="venture-desc">A property-focused venture working to make property discovery and real estate experiences more accessible.</p>
+            <a class="pill-link" href="/ventures#adido-homes">Learn more<span class="sr-only"> about Adido Homes</span></a>
           </article>
         </div>
         <p class="venture-note">Our portfolio will evolve as we develop, test and launch new ideas.</p>
       </div>
     </section>
 
-    <!-- Principles -->
-    <section class="principles section-pad" id="thinking">
-      <div class="container">
-        <p class="label label-light reveal">03 — How we think</p>
-        <div class="principles-head reveal">
-          <h2>Progress is built with <em>purpose.</em></h2>
-          <p>We believe innovation should be more than a trend or a technology demonstration. It should improve something that matters.</p>
-        </div>
-        <div class="principle-grid">
-          <article class="reveal"><span>01</span><h3>Start with people</h3><p>Understand the people, constraints and everyday realities behind a problem before designing a solution.</p></article>
-          <article class="reveal" style="--d:.08s"><span>02</span><h3>Think across borders</h3><p>Learn from African experience and useful ideas emerging from every part of the world.</p></article>
-          <article class="reveal" style="--d:.16s"><span>03</span><h3>Build with intention</h3><p>Use sound engineering, thoughtful experimentation and responsible technology to create lasting value.</p></article>
-          <article class="reveal" style="--d:.24s"><span>04</span><h3>Keep learning</h3><p>Stay curious about science, culture, business and the changes shaping our shared future.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Perspective -->
     <section class="perspective section-pad">
       <div class="container">
-        <p class="label label-ink reveal">04 — Our perspective</p>
-        <blockquote class="reveal">“The future is not something we simply wait for. It is something we learn to <em>build.</em>”</blockquote>
-        <p class="perspective-copy reveal" style="--d:.1s">We are inspired by the ingenuity already present across Africa and by the exchange of knowledge across cultures. Our ambition is to turn that curiosity into useful work, one meaningful step at a time.</p>
+        <p class="label label-ink">Our vision</p>
+        <blockquote>“The future is not something we simply wait for. It is something we learn to <em>build.</em>”</blockquote>
+        <p class="perspective-copy">We believe innovation should be more than a trend or a technology demonstration. It should improve something that matters.</p>
+        <a class="button button-dark" href="/vision">Read our vision</a>
       </div>
     </section>
 
-    <!-- Contact -->
+    <section class="leader section-pad" id="leadership">
+      <div class="container leader-grid">
+        <div class="leader-photo"><img src="/images/steven-matetcho.jpg" alt="Steven Yao Matetcho, Founder and CEO of AdidoGroup" width="880" height="1099" loading="lazy"></div>
+        <div class="leader-copy">
+          <p class="label">Leadership</p>
+          <h2>Steven Yao Matetcho</h2>
+          <p class="leader-role">Founder &amp; CEO</p>
+          <p class="leader-bio">Steven is a software engineer and the founder of AdidoGroup. He leads the group's direction and the products it builds, with a focus on technology that solves everyday problems.</p>
+          <a class="button button-dark" href="/about#leadership">Meet our founder</a>
+        </div>
+      </div>
+    </section>
     <section class="contact section-pad" id="contact">
-      <div class="container contact-inner reveal">
-        <p class="label label-light">05 — Start a conversation</p>
+      <div class="container contact-inner">
+        <p class="label label-light">Start a conversation</p>
         <h2>Have an idea worth <em>building?</em></h2>
         <p>We welcome thoughtful conversations, collaborations and opportunities to create something useful.</p>
-        <a class="button button-lime" href="https://tech.adidogroup.com/">Connect with AdidoGroup <span aria-hidden="true">↗</span></a>
+        <a class="button button-lime" href="https://tech.adidogroup.com/">Connect with AdidoGroup</a>
       </div>
     </section>
   </main>
@@ -259,20 +205,20 @@
   <footer class="site-footer">
     <div class="container footer-top">
       <div class="footer-about">
-        <a class="brand footer-brand" href="#top" aria-label="AdidoGroup home"><span class="brand-mark">A<span>.</span></span><span class="brand-name">adido<span>group</span></span></a>
+        <a class="brand footer-brand" href="/" aria-label="AdidoGroup home"><span class="brand-mark">A</span><span class="brand-name">adido<span>group</span></span></a>
         <p>Building what moves us forward.</p>
       </div>
       <nav class="footer-col" aria-label="Footer navigation">
         <h2>Explore</h2>
-        <a href="#about">About</a>
-        <a href="#ventures">Our ventures</a>
-        <a href="#thinking">Our thinking</a>
-        <a href="#contact">Get in touch</a>
+        <a href="/about">About</a>
+        <a href="/ventures">Our ventures</a>
+        <a href="/vision">Our vision</a>
+        <a href="/#contact">Get in touch</a>
       </nav>
       <nav class="footer-col" aria-label="Our ventures">
         <h2>Ventures</h2>
         <a href="https://tech.adidogroup.com/" target="_blank" rel="noopener">Adido Tech<span class="sr-only"> (opens in a new tab)</span></a>
-        <a href="#adido-serve">Adido Serve</a>
+        <a href="/ventures#adido-serve">Adido Serve</a>
         <a href="https://homes.adidogroup.com/" target="_blank" rel="noopener">Adido Homes<span class="sr-only"> (opens in a new tab)</span></a>
       </nav>
     </div>
@@ -280,7 +226,7 @@
     <div class="container footer-bottom">
       <span>© <span id="year">2026</span> AdidoGroup. All rights reserved.</span>
       <span>African roots. Open horizons.</span>
-      <a class="back-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      <a class="back-top" href="#top">Back to top</a>
     </div>
   </footer>
 

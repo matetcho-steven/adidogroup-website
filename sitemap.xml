@@ -1,7 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://adidogroup.com/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://adidogroup.com/about</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://adidogroup.com/ventures</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://adidogroup.com/vision</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://adidogroup.com/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://adidogroup.com/about</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://adidogroup.com/images/steven-matetcho.jpg</image:loc>
+      <image:title>Steven Yao Matetcho, Founder and CEO of AdidoGroup</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://adidogroup.com/ventures</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://adidogroup.com/vision</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
 </urlset>
